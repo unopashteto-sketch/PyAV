@@ -1,5 +1,7 @@
 name: tests
 on:
+  push:
+    branches: lgpl
   workflow_dispatch:
 jobs:
   package-wheel:
